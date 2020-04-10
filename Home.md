@@ -58,7 +58,7 @@ Grids have the following configuration options:
 ## **Grid Filtering**
 
 Grids have the following "row" filter configuration options:
-<br>
+
 1. removeSpinnersDecimalsFromNumberFilters:
     1. true - removes the up/down arrows from number filter input
     2. false - uses AIM's default spinners
